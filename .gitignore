@@ -1,0 +1,13 @@
+# Generated skill evaluation and packaging artifacts
+/skills/*-workspace/
+/*.skill
+
+# Python tooling artifacts
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system artifacts
+.DS_Store
+*.swp
+*.swo
+*~
